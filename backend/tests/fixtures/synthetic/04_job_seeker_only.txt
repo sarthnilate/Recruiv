@@ -1,0 +1,35 @@
+# SYNTHETIC TEST DATA — Job seeker only in comments
+# Post URL: https://www.linkedin.com/posts/synthetic-job-seeker-10004
+Claire Dubois • 1st
+Head of Data at Borealis Analytics Fake
+4d
+
+Hiring a Lead Data Engineer (Spark / dbt) at Borealis Analytics Fake.
+Contact: claire.dubois@borealis-fake.example.test
+
+9 reactions • 3 comments
+Like
+Comment
+
+Most relevant
+
+kevin.parker • 3rd
+Senior Data Engineer | Open to Work
+3d
+Hi Claire, I am a job seeker with 7 years of Spark and dbt experience. You can reach me at kevin.parker@jobseeker.example.test or +1-555-017-7007. Please consider my application!
+Like
+Reply
+
+Sonia Gupta • 3rd
+Data Analyst
+2d
+Interested in this opportunity! Looking for my next full-time role.
+Like
+Reply
+
+Liam O'Connor • 3rd
+ML Engineer
+1d
+DM sent! Actively looking.
+Like
+Reply

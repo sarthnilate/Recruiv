@@ -1,0 +1,28 @@
+# SYNTHETIC TEST DATA — Duplicate commenter in comments
+# Post URL: https://www.linkedin.com/posts/synthetic-duplicate-commenter-10005
+Victor Morales • 1st
+Engineering Manager at Cedar Grove Tech
+2d
+
+Cedar Grove Tech is hiring a Senior QA Automation Engineer.
+Email qa-jobs@cedargrove.example.test.
+
+14 reactions • 2 comments
+Like
+Comment
+
+Most relevant
+
+Nadia Kapoor • 2nd
+Lead Recruiter at Silverline Staffing Agency
+1d
+We are an IT staffing agency and recruitment partner. Contact me at nadia@silverline.example.test.
+Like
+Reply
+
+Nadia Kapoor • 2nd
+Lead Recruiter at Silverline Staffing Agency
+12h
+Following up — Silverline Staffing Agency is a recruitment consultancy with QA automation bench candidates ready. Reach me at nadia@silverline.example.test or +1-555-015-8008.
+Like
+Reply

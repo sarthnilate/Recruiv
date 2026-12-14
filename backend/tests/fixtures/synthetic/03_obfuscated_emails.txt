@@ -1,0 +1,30 @@
+# SYNTHETIC TEST DATA — Recruiters with obfuscated emails
+# Post URL: https://www.linkedin.com/posts/synthetic-obfuscated-emails-10003
+Marcus Sterling • 1st
+CTO at Quantum Ledger Demo Inc
+1d
+
+We need a Senior Rust Security Engineer at Quantum Ledger Demo Inc.
+Reach me directly at marcus [at] quantumledger [dot] example [dot] test or +1-555-018-5005.
+
+12 reactions • 2 comments
+Like
+Comment
+
+Most relevant
+
+Hannah Abbott • 2nd
+Founder at Velvet Recruitment Consultancy
+18h
+We are a boutique recruitment consultancy specializing in Rust & Web3 security talent.
+Send specs to hannah(at)velvet-recruit(dot)example(dot)test or call +1-555-019-6006.
+Like
+Reply
+
+Owen Grant • 2nd
+Director at Summit IT Staffing Agency
+10h
+Summit IT Staffing Agency is a technical staffing partner with Rust engineers available.
+Email me at owen at summit-staffing dot example dot test.
+Like
+Reply

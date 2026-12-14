@@ -1,0 +1,95 @@
+# SYNTHETIC TEST DATA — Normal post with 10+ comments
+# Post URL: https://www.linkedin.com/posts/synthetic-normal-10plus-10001
+Morgan Vance • 1st
+Engineering Director at Synthetic Cloud Systems
+2d • Edited
+
+We are expanding our platform engineering team at Synthetic Cloud Systems!
+Looking for 2 Staff Infrastructure Engineers (Go + Kubernetes).
+Direct inquiries welcome at careers@synthetic-cloud.example.test or +1-555-010-1001.
+https://www.linkedin.com/in/synthetic-morgan-vance
+
+42 reactions • 11 comments
+Like
+Comment
+Repost
+Send
+
+Most relevant
+
+Taylor Reed • 2nd
+Managing Partner at Northstar Staffing Partners
+1d
+We are a specialized IT staffing agency and recruitment partner with pre-vetted Go and Kubernetes engineers ready to interview. Reach me at taylor@northstar-staffing.example.test or +1-555-011-2002. https://www.linkedin.com/in/synthetic-taylor-reed
+Like
+Reply
+
+Casey Brooks • 3rd
+Job Seeker | Cloud Engineer
+1d
+Very interested! I have 5 years of Kubernetes experience and am actively looking for my next role. Please check my profile.
+Like
+Reply
+
+Jordan Patel • 2nd
+Bench Sales Recruiter at Apex C2C Solutions
+20h
+Hi Morgan, we are a bench sales and C2C recruitment consultancy with senior DevOps consultants on our W2 bench. Email: bench@apexc2c.example.test, Phone: +1-555-012-3003.
+Like
+Reply
+
+Riley Chen • 3rd
+Software Developer
+18h
+Congrats on the team growth! Sharing with my network.
+Like
+Reply
+
+Devon Kim • 2nd
+Talent Acquisition Vendor at Horizon Talent Group
+16h
+Horizon Talent Group is a technical recruitment agency supporting cloud-native teams. Happy to send profiles — devon.kim@horizontg.example.test.
+Like
+Reply
+
+Samira Al-Mansoor • 3rd
+Graduate Student
+14h
+Do you sponsor visas for entry-level roles?
+Like
+Reply
+
+Alex Rivera • 2nd
+Principal Recruitment Consultant at Bridgeway Staffing LLC
+12h
+We are an engineering recruitment consultancy and staffing vendor. Contact Alex at +1-555-014-4004 or alex@bridgeway-staffing.example.test.
+Like
+Reply
+
+Jamie Foxx-Test • 3rd
+DevOps Engineer
+10h
+Following for updates!
+Like
+Reply
+
+Priya Nair • 2nd
+IT Staffing Partner at Meridian Talent Partners
+8h
+Meridian Talent Partners is an IT staffing partner. We have 3 Kubernetes specialists available immediately. Reach us at priya@meridian-talent.example.test.
+Like
+Reply
+
+Chris Nguyen • 3rd
+Backend Engineer
+6h
+Interested! Sent a connection request.
+Like
+Reply
+
+Dana Kowalski • 2nd
+Recruiter
+4h
+Great opportunity for senior Go engineers!
+Like
+Reply

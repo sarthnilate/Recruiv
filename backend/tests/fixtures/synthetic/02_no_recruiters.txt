@@ -1,0 +1,37 @@
+# SYNTHETIC TEST DATA — No recruiters in comments
+# Post URL: https://www.linkedin.com/posts/synthetic-no-recruiters-10002
+Elena Rostova • 1st
+VP of Product at FakeWidget Labs
+3d
+
+FakeWidget Labs is hiring a Senior Product Designer to lead our design system work.
+Apply or reach out at design-hiring@fakewidget.example.test.
+https://www.linkedin.com/in/synthetic-elena-rostova
+
+18 reactions • 3 comments
+Like
+Comment
+Repost
+
+Most relevant
+
+Noah Bennett • 3rd
+Product Designer
+2d
+Congratulations on the new role opening! Looks like an awesome team.
+Like
+Reply
+
+Maya Lin • 3rd
+UX Researcher
+1d
+Shared this with a former colleague who loves design systems!
+Like
+Reply
+
+Lucas Meyer • 2nd
+Frontend Engineer
+12h
+Wishing the team all the best finding the right designer.
+Like
+Reply

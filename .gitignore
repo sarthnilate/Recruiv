@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+backend/.venv/
+__pycache__/
+*.py[cod]
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Local databases & env files
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Logs & OS files
+*.log
+.DS_Store
+.pytest_cache/
